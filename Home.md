@@ -1,8 +1,11 @@
 SigFW project contains the open-source implementation of the SS7 Firewall and Diameter Firewall.
 
+# Installation and Build Instructions
+For installation and build instructions refer to this [page](https://github.com/P1sec/SigFW/wiki/Installation-and-Build-Instructions).
+
 # SigFW introduction
-* [SigFW BlackHat USA 2017 Presentation](https://github.com/H21lab/SigFW/blob/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks.pdf)
-* [SigFW BlackHat USA 2017 Whitepaper](https://github.com/H21lab/SigFW/blob/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks-wp.pdf)
+* [SigFW BlackHat USA 2017 Presentation](https://github.com/P1sec/SigFW/blob/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks.pdf)
+* [SigFW BlackHat USA 2017 Whitepaper](https://github.com/P1sec/SigFW/blob/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks-wp.pdf)
 
 
 # Open SS7 Firewall
@@ -43,3 +46,4 @@ SigFW project contains the open-source implementation of the SS7 Firewall and Di
 * Passive run (re-run traffic from pcap or passive interface to test the firewall)
 * LUA programmable firewall rules
 * Scalable/Decentralized solution
+
